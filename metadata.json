@@ -1,0 +1,6 @@
+{
+  "name": "Daybook",
+  "description": "Unified personal productivity and study workspace with To-Do List, Expense Tracker, Notes, Study Planner, Habit Tracker, and Attendance Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
